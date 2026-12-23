@@ -1,0 +1,34 @@
+# Hasil render dan pratinjau besar
+*.mp4
+*.mov
+*.webm
+*.mkv
+render/
+output/
+pratinjau/
+
+# Suara dan aset kerja sementara
+*.wav
+*.mp3
+*.aac
+rekaman-mentah/
+
+# Dependensi dan cache
+node_modules/
+.cache/
+dist/
+build/
+
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Rahasia jangan pernah ikut repo
+.env
+.env.*
+*.key
+*.pem
+kunci-api.txt
