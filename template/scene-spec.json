@@ -1,0 +1,170 @@
+{
+    "persetujuan": {
+        "hasilAkhirDisetujuiPemilik": false,
+        "naskahDisetujuiPemilik": false,
+        "publikasi": "menunggu persetujuan pemilik"
+    },
+    "proyek": {
+        "bahasa": "id-ID",
+        "font": {
+            "isi": "sans-serif berhak pakai",
+            "judul": "sans-serif tebal berhak pakai"
+        },
+        "format": {
+            "fps": 30,
+            "lebar": 1920,
+            "rasio": "16:9",
+            "tinggi": 1080
+        },
+        "formatTegak": {
+            "fps": 30,
+            "lebar": 1080,
+            "rasio": "9:16",
+            "tinggi": 1920
+        },
+        "gayaVisual": "peta-sejarah-nusantara",
+        "judulKerja": "Kenapa Pelabuhan Lama Jadi Ramai",
+        "warna": {
+            "aksen": "#e0a458",
+            "latar": "#0f2a2e",
+            "sorotan": "#7fd1c0",
+            "utama": "#f2e8cf"
+        }
+    },
+    "render": {
+        "bitrateVideoMbps": 16,
+        "codecAudio": "aac",
+        "codecVideo": "h264",
+        "namaBerkasContoh": "peta-pelabuhan-16x9-v1.mp4",
+        "wadah": "mp4"
+    },
+    "scene": [
+        {
+            "durasiDetik": 4,
+            "kamera": {
+                "dariSkala": 1.0,
+                "gerak": "mendekat",
+                "keSkala": 1.25,
+                "pelunakan": "halus-awal-akhir"
+            },
+            "nama": "hook",
+            "narasi": "Peta ini terlihat kosong. Padahal jalurnya ramai sekali.",
+            "nomor": 1,
+            "suara": {
+                "efek": "nada pendek saat penanda menyala",
+                "musik": "masuk pelan"
+            },
+            "sumber": "catatan-riset-1",
+            "teksLayar": [
+                "Jalur ramai",
+                "yang hilang"
+            ],
+            "transisi": "potong",
+            "visual": "peta redup, satu penanda pelabuhan menyala"
+        },
+        {
+            "durasiDetik": 8,
+            "kamera": {
+                "arah": "mengikuti panah angin",
+                "gerak": "geser",
+                "pelunakan": "halus-awal-akhir"
+            },
+            "nama": "konteks-angin",
+            "narasi": "Kapal bergerak mengikuti musim angin, berangkat dan pulang bergantian.",
+            "nomor": 2,
+            "suara": {
+                "efek": "angin lembut",
+                "musik": "latar rendah"
+            },
+            "sumber": "catatan-riset-2",
+            "teksLayar": [
+                "Angin menentukan jadwal"
+            ],
+            "transisi": "larut",
+            "visual": "panah angin dua arah di atas peta"
+        },
+        {
+            "data": {
+                "ikon": [
+                    "air-tawar",
+                    "gudang",
+                    "pasar"
+                ]
+            },
+            "durasiDetik": 10,
+            "kamera": {
+                "gerak": "tetap"
+            },
+            "nama": "bukti-tiga-kebutuhan",
+            "narasi": "Pelabuhan yang baik butuh air tawar, gudang, dan pasar.",
+            "nomor": 3,
+            "suara": {
+                "efek": "ketukan lembut tiap ikon",
+                "musik": "latar rendah"
+            },
+            "sumber": "catatan-riset-3",
+            "teksLayar": [
+                "Air, gudang, pasar"
+            ],
+            "transisi": "potong",
+            "visual": "tiga ikon muncul satu per satu di dekat penanda"
+        },
+        {
+            "data": {
+                "catatan": "angka contoh untuk template, ganti dengan data bersumber",
+                "jenisGrafik": "batang",
+                "mulaiDariNol": true,
+                "nilai": [
+                    {
+                        "angka": 40,
+                        "label": "Awal"
+                    },
+                    {
+                        "angka": 95,
+                        "label": "Sesudah"
+                    }
+                ],
+                "satuan": "kapal per musim"
+            },
+            "durasiDetik": 10,
+            "kamera": {
+                "gerak": "tetap"
+            },
+            "nama": "data-perbandingan",
+            "narasi": "Dalam contoh data ini, kunjungan kapal naik dari 40 menjadi 95 per musim.",
+            "nomor": 4,
+            "suara": {
+                "efek": "nada selesai saat batang penuh",
+                "musik": "latar rendah"
+            },
+            "sumber": "wajib-diisi-sumber-asli",
+            "teksLayar": [
+                "Kunjungan kapal per musim"
+            ],
+            "transisi": "larut",
+            "visual": "grafik batang dua nilai tumbuh mengikuti narasi"
+        },
+        {
+            "durasiDetik": 6,
+            "kamera": {
+                "dariSkala": 1.25,
+                "gerak": "menjauh",
+                "keSkala": 1.0,
+                "pelunakan": "halus-awal-akhir"
+            },
+            "nama": "kesimpulan",
+            "narasi": "Kota besar tumbuh di tempat angin, air, dan pasar bertemu.",
+            "nomor": 5,
+            "suara": {
+                "efek": "tidak ada",
+                "musik": "naik sedikit lalu turun"
+            },
+            "sumber": "kesimpulan-dari-scene-sebelumnya",
+            "teksLayar": [
+                "Angin, air, pasar"
+            ],
+            "transisi": "larut-ke-penutup",
+            "visual": "peta penuh, semua rute terang"
+        }
+    ]
+}
