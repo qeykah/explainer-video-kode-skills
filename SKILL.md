@@ -153,3 +153,13 @@ bila baru dirender. Jangan bilang viral atau pasti berpenghasilan.
 - Dilarang menjalankan atau menyalin kode asing yang belum diperiksa
   lisensi dan keamanannya.
 - Dilarang mengunggah, deploy, atau membayar tanpa persetujuan pemilik.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah video penjelasan dari kode dengan diagram dan simulasi.
+Urutan pilihan awalnya adalah D3 dan p5.js dan PixiJS sesuai adegan lalu anime.js untuk timeline.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Render frame demi frame wajib deterministik agar hasil video sama setiap render. Catat benih acak bila memakai partikel acak.
